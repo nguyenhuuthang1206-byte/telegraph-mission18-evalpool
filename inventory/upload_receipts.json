@@ -1,0 +1,201 @@
+{
+  "node": "https://devnode.telegraphprotocol.com",
+  "chain_id": 11155111,
+  "submitter": "0xA93A265cCdc06E3EcD8D95E1bB3609c58022FBb1",
+  "uploaded_at_utc": "2026-12-20T04:11:26+00:00",
+  "batches": [
+    {
+      "intent_id": "CODE_GENERATION_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:18+00:00",
+      "response": {
+        "intent_id": "CODE_GENERATION_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 296,
+          "quarantine": 75
+        }
+      }
+    },
+    {
+      "intent_id": "CODE_PATCH_VERIFY_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:19+00:00",
+      "response": {
+        "intent_id": "CODE_PATCH_VERIFY_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 13,
+        "state_counts": {
+          "admitted": 14,
+          "eligible": 582,
+          "quarantine": 37
+        }
+      }
+    },
+    {
+      "intent_id": "CODE_REVIEW_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:19+00:00",
+      "response": {
+        "intent_id": "CODE_REVIEW_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 1120
+        }
+      }
+    },
+    {
+      "intent_id": "CONTENT_EXTRACTION_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:20+00:00",
+      "response": {
+        "intent_id": "CONTENT_EXTRACTION_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 364,
+          "quarantine": 155,
+          "superseded": 91
+        }
+      }
+    },
+    {
+      "intent_id": "FACT_CHECK_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:21+00:00",
+      "response": {
+        "intent_id": "FACT_CHECK_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 13,
+          "eligible": 1090,
+          "rejected": 6
+        }
+      }
+    },
+    {
+      "intent_id": "GRID_POWER_PRICE",
+      "uploaded_at_utc": "2026-12-20T04:11:22+00:00",
+      "response": {
+        "intent_id": "GRID_POWER_PRICE",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 31
+        }
+      }
+    },
+    {
+      "intent_id": "QUESTION_ANSWERING_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:23+00:00",
+      "response": {
+        "intent_id": "QUESTION_ANSWERING_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 1377,
+          "rejected": 24,
+          "superseded": 5
+        }
+      }
+    },
+    {
+      "intent_id": "REGRESSION_VERIFY_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:24+00:00",
+      "response": {
+        "intent_id": "REGRESSION_VERIFY_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 271,
+          "quarantine": 321,
+          "rejected": 1
+        }
+      }
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:25+00:00",
+      "response": {
+        "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 263,
+          "quarantine": 247,
+          "rejected": 4
+        }
+      }
+    },
+    {
+      "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+      "uploaded_at_utc": "2026-12-20T04:11:26+00:00",
+      "response": {
+        "intent_id": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+        "submitter": "0xa93a265ccdc06e3ecd8d95e1bb3609c58022fbb1",
+        "signed": true,
+        "received": 12,
+        "accepted": 12,
+        "duplicate": 0,
+        "rejected": 0,
+        "curated": 12,
+        "state_counts": {
+          "admitted": 12,
+          "eligible": 518,
+          "quarantine": 330,
+          "rejected": 1
+        }
+      }
+    }
+  ]
+}
