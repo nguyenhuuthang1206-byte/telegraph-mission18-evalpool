@@ -1,158 +1,154 @@
 {
-  "verified_at_utc": "2026-12-20T04:11:33+00:00",
+  "verified_at_utc": "2026-12-20T06:22:57+00:00",
   "node": "https://devnode.telegraphprotocol.com",
   "submitter": "0xA93A265cCdc06E3EcD8D95E1bB3609c58022FBb1",
   "total_rows": 120,
   "unique_row_hashes": 120,
   "status_counts": {
-    "admitted": 120
+    "eligible": 120
   },
   "provenance_counts": {
     "attested": 120
   },
   "by_intent": {
     "CODE_GENERATION_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "CODE_PATCH_VERIFY_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "CODE_REVIEW_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "CONTENT_EXTRACTION_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "FACT_CHECK_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "GRID_POWER_PRICE": {
-      "admitted": 12
+      "eligible": 12
     },
     "QUESTION_ANSWERING_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "REGRESSION_VERIFY_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "RESEARCH_SYNTHESIS_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     },
     "SENSOR_TELEMETRY_VERIFY_GENERAL": {
-      "admitted": 12
+      "eligible": 12
     }
   },
   "pool_snapshots": {
     "CODE_GENERATION_GENERAL": {
       "submitters": 6,
-      "eligible_submitters": 5,
+      "eligible_submitters": 6,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 296,
+        "admitted": 1,
+        "eligible": 308,
         "quarantine": 75
       }
     },
     "CODE_PATCH_VERIFY_GENERAL": {
       "submitters": 8,
-      "eligible_submitters": 7,
+      "eligible_submitters": 8,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 14,
-        "eligible": 582,
-        "quarantine": 37
+        "eligible": 608,
+        "quarantine": 25
       }
     },
     "CODE_REVIEW_GENERAL": {
       "submitters": 22,
-      "eligible_submitters": 21,
+      "eligible_submitters": 22,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 1120
+        "admitted": 1,
+        "eligible": 1132
       }
     },
     "CONTENT_EXTRACTION_GENERAL": {
       "submitters": 8,
-      "eligible_submitters": 7,
+      "eligible_submitters": 8,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 364,
+        "eligible": 376,
         "quarantine": 155,
         "superseded": 91
       }
     },
     "FACT_CHECK_GENERAL": {
       "submitters": 16,
-      "eligible_submitters": 15,
+      "eligible_submitters": 16,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 13,
-        "eligible": 1090,
+        "eligible": 1103,
         "rejected": 6
       }
     },
     "GRID_POWER_PRICE": {
       "submitters": 3,
-      "eligible_submitters": 2,
+      "eligible_submitters": 3,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 31
+        "eligible": 43
       }
     },
     "QUESTION_ANSWERING_GENERAL": {
       "submitters": 16,
-      "eligible_submitters": 15,
+      "eligible_submitters": 16,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 1377,
+        "admitted": 1,
+        "eligible": 1389,
         "rejected": 24,
         "superseded": 5
       }
     },
     "REGRESSION_VERIFY_GENERAL": {
       "submitters": 7,
-      "eligible_submitters": 6,
+      "eligible_submitters": 7,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 271,
+        "admitted": 1,
+        "eligible": 283,
         "quarantine": 321,
         "rejected": 1
       }
     },
     "RESEARCH_SYNTHESIS_GENERAL": {
       "submitters": 7,
-      "eligible_submitters": 6,
+      "eligible_submitters": 7,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 263,
+        "admitted": 1,
+        "eligible": 275,
         "quarantine": 247,
         "rejected": 4
       }
     },
     "SENSOR_TELEMETRY_VERIFY_GENERAL": {
       "submitters": 8,
-      "eligible_submitters": 7,
+      "eligible_submitters": 8,
       "min_submitters": 3,
-      "current_epoch": 231,
+      "current_epoch": 232,
       "by_state": {
-        "admitted": 12,
-        "eligible": 518,
-        "quarantine": 330,
+        "admitted": 1,
+        "eligible": 542,
+        "quarantine": 318,
         "rejected": 1
       }
     }
@@ -163,7 +159,7 @@
       "case_id": "61d7c9f4817d4600f9481f61e58fef755eac7f004ab4e20d8ea546ff5f3fe7da",
       "row_hash": "cd280dcf0cfe993e02c48a5ed6917a01da49aaca95b0b3fd19148a464c2e2e5b",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.082805Z"
@@ -173,7 +169,7 @@
       "case_id": "aad3a37cf2db45bbaf58abe7ab631ecb6060663ad4cffc004e0daab75af31ace",
       "row_hash": "ff833082f24c28e976c160c1dd39cc51dc30430382cf1cc2cef596c5162598f3",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.081733Z"
@@ -183,7 +179,7 @@
       "case_id": "42ab59a7e206e717c908c186e6f962ac0fd053f54381269e35eb70ce075d1fe7",
       "row_hash": "cd19040392546558087d32f62b1b00eea88fe02a1d192698f868dc745375d92a",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.080411Z"
@@ -193,7 +189,7 @@
       "case_id": "ecdde6f951f4d48da139bf70c598ef457877d1d56ae0a98ef89fcae9a4754330",
       "row_hash": "e241dd2c3fc748e11d6ad2282ad199bf45e0e3c603f116eb0162d717cb40a7dc",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.079166Z"
@@ -203,7 +199,7 @@
       "case_id": "42de6dc7b9bf08f9551f60e5d96b4f48d7bed32919200ecc7b01265efbbf3ea6",
       "row_hash": "5252ee1bfa8adee509274a6528c970ee75c965f0171894ef19e65e2d4ceb88f0",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.078009Z"
@@ -213,7 +209,7 @@
       "case_id": "43882a431ef8108c6c6634cbcd2e9fbda527ec0f448e03dadc0a7298638aa693",
       "row_hash": "308a84204e4c4fadc7a2481e687f780b5a7c2c56710da998b133c0fc1d12c491",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.076811Z"
@@ -223,7 +219,7 @@
       "case_id": "dc760c8dba1219570849b5844cefd373c0669c3a948215d9a37249705d86fc94",
       "row_hash": "087877fb753ef8e02da613e9b6360fa6bf5d03a0f54c9cfd9ecde66814df7393",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.075526Z"
@@ -233,7 +229,7 @@
       "case_id": "0bd6a4f6ea93533be64e97e57f4048124768175f03b9d1840848f39e532153ed",
       "row_hash": "f595cd969185d4c904bbb671fc7deee6b96a9e686bdc404f4c54e4efad149b7b",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.074101Z"
@@ -243,7 +239,7 @@
       "case_id": "7bdb7b6b2dbadd464c8ffc9f39458c2df251c3c33089f93ff60db958070369ea",
       "row_hash": "7806b865f6b6917ba68c54446661b7f4cc3835efcd6dc9019257a0e67d1ea24b",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.072847Z"
@@ -253,7 +249,7 @@
       "case_id": "654e2190e9cd3eff130ea07e8f74a1e01e5df08e1be4f045309bcfb011ecb311",
       "row_hash": "18f25aa5c99d2cacb215715597c997e6a1220384d8367799f58ae54596d6aaa9",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.071568Z"
@@ -263,7 +259,7 @@
       "case_id": "46cd35f54a1a152d7c522d64ef248c88feb552e27af8e781c903fc44bd5e0634",
       "row_hash": "d89d139212d44672bcd6fd1dac0126793cb92cc42d66a87b22aed59389c1090f",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.070132Z"
@@ -273,7 +269,7 @@
       "case_id": "50776d418979329b4a4676d39a359d863d120e2d7b6faa2e20156dbda7a44e82",
       "row_hash": "a43002a51233cbfe1d498269bb482a14a005822e09aef8cfce79d7ccee142ab9",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:32.068473Z"
@@ -283,7 +279,7 @@
       "case_id": "28543e8cf14b910662836f44e7db16f6ad11ae37339636aa354a4ac24f9d7e04",
       "row_hash": "c71c3804fce549c6a87d93b3db7a5e6228b2601b6180af6bc7c9e14d96147987",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.136733Z"
@@ -293,7 +289,7 @@
       "case_id": "7379df4598a4484543b788a5ea7bcf216b60cf0aff2122e907945d3806d27fe1",
       "row_hash": "23f6349804b883d7456a264c86e67b292c1b194ac5de9209f328a777dc3c7926",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.135578Z"
@@ -303,7 +299,7 @@
       "case_id": "cccd47b08e5a01ef10e018ae8f2e028deefb1c1cb39cbddf4659ded86634f9cd",
       "row_hash": "b1a9f23813e5f38a8c22e5b5965c2b4f2b6b1a0a766597c5e8d92036baed8495",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.134371Z"
@@ -313,7 +309,7 @@
       "case_id": "4b9aa682b9549f68f84871a7be4cd721660061b2aa950bbd681d5e2c7c455a55",
       "row_hash": "040e050f0c0114ddfdc147611e5db55b0d163ba0b80670c550b70e287e78043c",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.133168Z"
@@ -323,7 +319,7 @@
       "case_id": "0a9066fe4ef5800b890a570383123f5dd19124fe0933b7884a4589d418a017fc",
       "row_hash": "3b4de9664b051752c97d1b7aac4ef604911e4d1eddcab55fc80e1287f6d8a502",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.132093Z"
@@ -333,7 +329,7 @@
       "case_id": "650d24fc721462fae05dacffada3e47e1b8c075031948c2b9357694ca211f247",
       "row_hash": "3a23b0e7a0b3999e7fd61c3b24f500136835c9be7d57591fa8b1a490972434a6",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.130675Z"
@@ -343,7 +339,7 @@
       "case_id": "046375cc756f59c445384a17adc23371b280c47fd8f599901d552c5d1e81446d",
       "row_hash": "3ff0faaac792abc3e70a870dda6e13ebb22a39331049a2f85cf951aec569a307",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.129408Z"
@@ -353,7 +349,7 @@
       "case_id": "28bc1c6d9bec6c8ff4f19c7232d65b61540a66084aadd203c6840b76f809ee16",
       "row_hash": "00456dff8e746c4fb54afa06812644859d6359ee3d2b831585d6cb8dee46804a",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.12819Z"
@@ -363,7 +359,7 @@
       "case_id": "ce713a781cb19a10f44367006f68e7a4d1b1de7d6aaac914d11b273380a2ad99",
       "row_hash": "f8466580add160ec56b1e0c872db9492592c9513486d9ffbfaafc631188de73c",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.127109Z"
@@ -373,7 +369,7 @@
       "case_id": "ec57c920c0d8760883d64910484a0aefde2bd29418499c1f4a3abd0c2f3287c4",
       "row_hash": "d665f5a147f0f851c95a939e8ac48fac270ea29366aa445ad7af456975b2a4ca",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.125878Z"
@@ -383,7 +379,7 @@
       "case_id": "4f9222a1b0b5626e87275d9cbdbbe125f1bf17a2f4941aff680ca42b9be71e96",
       "row_hash": "9e41b03e822d6c590f51fd11071f7cee69bce6b6624b3439b16e8c6d3f8a6478",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.124501Z"
@@ -393,7 +389,7 @@
       "case_id": "6a51580f708572fb8cf1c45ab60f8c40869608026bbb691dcb1d7c63d3947594",
       "row_hash": "f56c5e105135e7456b6e11e138acdad6fdf864aea737d840a5f3f5c6cf2547ff",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:31.122793Z"
@@ -403,7 +399,7 @@
       "case_id": "e69e925a01667c2268460d4ad208590199a7efe4b295c7c5fc75118596670f88",
       "row_hash": "29d7144920557551189efb523405c2d10c1067f38f94719814f29ed177a82907",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.172881Z"
@@ -413,7 +409,7 @@
       "case_id": "9310070432988282a5ca4027079370dec16d62de2ab935ed8244180ec121bac4",
       "row_hash": "62209d684a7224664fa4fc8165628c7085a960daeb061f2668dc87df77c6161e",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.171586Z"
@@ -423,7 +419,7 @@
       "case_id": "cd00392c6de759a7c5f08283baa0237038d8b7e9262635ff298aee2b6a491d69",
       "row_hash": "795f135b2111a3696b349e68a52b1e8e9761dd247debde477ed5aa3913ef272b",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.17054Z"
@@ -433,7 +429,7 @@
       "case_id": "e319501712b765f5fea1f1ddabe42768ea0a6e36aaf24d9b89109203230213a3",
       "row_hash": "21c19eb4a333955c17ea69bdec359fbf6ac10f87c3860638702313afce418db9",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.169255Z"
@@ -443,7 +439,7 @@
       "case_id": "e6976086608e936ab2a5daea94d93fff7d8388bd0d18321d031108318cc6cdea",
       "row_hash": "a1bcedb2f5963f72c2d80b40bc0c7f85382d236d57c2e79d6c692cd69ecbb529",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.168066Z"
@@ -453,7 +449,7 @@
       "case_id": "98481abbd6662961338aa978fb6c49c70b7d5712e4dca4ca93b9019512c41a9a",
       "row_hash": "7b46385d4cfcc85aa911d87a9ba478b5fc22550b5140413451291f28c985e14a",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.166835Z"
@@ -463,7 +459,7 @@
       "case_id": "3a3307d8747c1238d2f587ed1de17c878c3d43ec2472e6ba10b135e3f10368a8",
       "row_hash": "8f3a257e1bb2bd0af7b9a9e21e0bae1dd2a35ca3e8523487823d26d96ffc1d4d",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.1656Z"
@@ -473,7 +469,7 @@
       "case_id": "04539d75c1f29c742fdf7ba86e86f38ad95ef4c833dbe22162226c93ecb22184",
       "row_hash": "5622c6329cc287e3e317408977f2f4c90390993bc46db48f989ce91f35e5fe89",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.164344Z"
@@ -483,7 +479,7 @@
       "case_id": "3e03bdf1203731e6503838b6cae24667f43a9b7f478036b877d27941a9479a3e",
       "row_hash": "99f770d924a59ce2a8b61499f640c79163bfe3c03f80d8cf7a1d0e4221c3aa68",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.163084Z"
@@ -493,7 +489,7 @@
       "case_id": "32635dcf0b745c020cbfe43802d597b21366eda4f7987d95ae68e2497cae3d3a",
       "row_hash": "a64768d1e2e7531a3d24e50dd74c8b612560861a1116b791675d38c8418ada87",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.161741Z"
@@ -503,7 +499,7 @@
       "case_id": "722e61e6d606e7ae3784289d1f48690bd2ad08a41fafb7073d9ba5451f0ebc30",
       "row_hash": "1662d58e180a92906abac80e318c8545df0190a65de014873102fc1060acbd1f",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.160475Z"
@@ -513,7 +509,7 @@
       "case_id": "7040a90c3633b3612f0b7319dc1a35c0c627339ddb643812031d078d609a9a7c",
       "row_hash": "20d6dd67d5ca8310bea7020d3710c7fb75ee8c38eb8cb2273a74dcd0a3728251",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:30.158814Z"
@@ -523,7 +519,7 @@
       "case_id": "f58f2953312e0665dcdeb1bd34e1d4cb765297196a5ab4545894dfb1a087cf7f",
       "row_hash": "40346e95beb1f1696c8273bde8e810da4bddaafc6e88c1866f86e62cea99567a",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.1696Z"
@@ -533,7 +529,7 @@
       "case_id": "b99e147e8dd5c779a8feea3d57ac8e7ebee6e75e9f4efa014e56c14651af8407",
       "row_hash": "72be99f6a11ee4b89b5e4232daecdaeacf3c7be0055c85648f7c3feb91146f70",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.16805Z"
@@ -543,7 +539,7 @@
       "case_id": "9b2ef6f948894da97cb5cab6ce544924e7dd9f5c6a2174936c6866c7725729d3",
       "row_hash": "15a688f2a927bc5e9f8230606b650b67150df1a9d27fd8cc6c064d4e0d77f5dc",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.166215Z"
@@ -553,7 +549,7 @@
       "case_id": "5dcd0274c686963d7b4776d8f19937c7821d43862678bb53a6acc29dd43eb00b",
       "row_hash": "f9b0debc7c22dee8b8e3df9ee4c9355c77efdfcf3b42dd5ba993731a11c42250",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.164948Z"
@@ -563,7 +559,7 @@
       "case_id": "0670cbc65f29f1b5637549632bf1f5aa16fcd048765db5f5579f7b23da1641c0",
       "row_hash": "ced9599e3b0add42fcc628b1d9f17483e3ac5314bab9818d9396d824b0568245",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.163204Z"
@@ -573,7 +569,7 @@
       "case_id": "0977438c749641d31d2ddedd8706139eba366cacbce7f062baf158b6ed90a2c4",
       "row_hash": "2e78eedb11ec7023d8e6ada731101a99e67a929ccd0cfa99410acf712e752967",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.161842Z"
@@ -583,7 +579,7 @@
       "case_id": "92a315210bd20b1798aeaa329785b29c57889190bd58497ca031a2c8484ef493",
       "row_hash": "303e5184d33ca7f1b15fc7ba58f98e510591951b964bc238c8d522c8a3988eb4",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.160225Z"
@@ -593,7 +589,7 @@
       "case_id": "f45bdd1fbc11cbf371df3da69175fff8daf6b9f7b5c1ec935aa80c5af95ce423",
       "row_hash": "fab99e3ce45693d7e66645985824dc5b1fa6270edb72aad7e18f3114e4d7e5ff",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.158719Z"
@@ -603,7 +599,7 @@
       "case_id": "05318e8a764d171351ce45e54847c934571a742dc71fff0395fd18b7d12bd2be",
       "row_hash": "166090326b4cb234beaa209fca9cc4679d24b88238878ed64262d9defe5db6c6",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.156896Z"
@@ -613,7 +609,7 @@
       "case_id": "926997a28385a80c2506f701c91f3c25d10164bfa706735fe7204a2d3b17ee99",
       "row_hash": "8ec80c73ed3a65ab36ab4ece0aa02866ab1207d71e2a9a890e275cd36930605b",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.155329Z"
@@ -623,7 +619,7 @@
       "case_id": "80db409c615e219151c5c358e8760bd4b8ba4c09bf50fd9b254c5b8a41bdcad8",
       "row_hash": "26cce66f09765fb91c7610f11dfbd6c6673a0cd8304fc26282442e1ad890635a",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.153509Z"
@@ -633,7 +629,7 @@
       "case_id": "b49ef64c1739e2ef0c327fc8703314c393c37ceff1b4113cfd0b9da9a68b1b09",
       "row_hash": "cb30885c85d2f66fc30db60ef9e81dd76db82b1f1c5624285d5973f2843b4cf2",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:29.151613Z"
@@ -643,7 +639,7 @@
       "case_id": "005e9bfd1541a9905d0e6baee148465457c4adf699d6a6a9822dec94e11d4d18",
       "row_hash": "3215804e61a59fed470025f0cbbce7ca27369a5841ca11ea569dc5a6551f3ebb",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.430335Z"
@@ -653,7 +649,7 @@
       "case_id": "8662a840200faba57cef49b80492daf6a83d1dd7ddee6f9dc01d3b906df90ccf",
       "row_hash": "0f4a041fa0afce3696ff50078e5cebfd17b8472df9c5e27f4c2c5dd663a1d914",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.42871Z"
@@ -663,7 +659,7 @@
       "case_id": "270b62a22affea25b5e53704f8b014cd26a34b2b36f09bfb27bb5df579199ce1",
       "row_hash": "be546e59fc09e23a04d5ea69c8086902d96d7a15ae6cbd452492dc68fad46f23",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.427122Z"
@@ -673,7 +669,7 @@
       "case_id": "98c6ae4b4e971396580b91bb030e7f9cd465ffe7b1baa02ae5b0c1180e42bab3",
       "row_hash": "e7807e6094cb110f02b6fa88688a36078b606309ba696a472651e4f18e80266a",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.425721Z"
@@ -683,7 +679,7 @@
       "case_id": "320b5ff2abd7bef31d11bb38a03885c90336e94f7470a730b3ab94dac9b6c928",
       "row_hash": "31dbf17bc5fd1845b7af7ec16ce4935716ee513809abdbb6dcfb4d74bae99575",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.424131Z"
@@ -693,7 +689,7 @@
       "case_id": "3a25b37cf4801f987b7042971f292847955f190f09f8c2cd37b4243687f2e78f",
       "row_hash": "bc438cac4cc9709db958039ca530ab88ece5c5816b8ce502f76f31f3148b8645",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.422732Z"
@@ -703,7 +699,7 @@
       "case_id": "c0439989c1b7f14473aa7d752a0dcc22fb6f332057460810e2503eb5f953c711",
       "row_hash": "cc97b12b6d55dbc880663cb71fdd143f4523fe43c9024ac4c16e49205e2f84df",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.42101Z"
@@ -713,7 +709,7 @@
       "case_id": "200251a9caa584beb987c426b61587bccbe45a722450a91ba49aedcd3bafabf9",
       "row_hash": "eaddae478748546c2cae4ca692737a84d23f5346922c5ea5becf93c7672ce113",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.41932Z"
@@ -723,7 +719,7 @@
       "case_id": "ddca5681fc91b5c3e7e15ef583c456040fc7e0ba611477bc3639651796689317",
       "row_hash": "3666c99002d3257969560760f58188170fb68b2d1428163bb96a385f710bde51",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.417548Z"
@@ -733,7 +729,7 @@
       "case_id": "055b1fa4067fdbdc264e081c95b2f9e7b424af98a16e59c10a2486283dc560f9",
       "row_hash": "3e08b66264bc5e66584c1ab149bda3cb51718bd3eb86d272092280bde9c4b2be",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.415932Z"
@@ -743,7 +739,7 @@
       "case_id": "27354f0b920328623414c0a54972df23486cf4cb84208b3cdc4cf89c1eb2316c",
       "row_hash": "f1196413b966d0b32020925daf6d8672fc6e63fd6ca05d0ca1cead3031b42163",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.414258Z"
@@ -753,7 +749,7 @@
       "case_id": "b693079b3b37f0475a0b198e9f7aae967e9886e27c41c4519b82af02654d8b3d",
       "row_hash": "be19ca51b7b0cb46dbadd7b50c17e68147c048505c47d87114ef3d728bf0e7ce",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:28.412711Z"
@@ -763,7 +759,7 @@
       "case_id": "b905045f75cf0394dfe68d3d68940419e9e27c04dc621e764983dcf3145bd95b",
       "row_hash": "3ea2843f06b9f0c9d3a8aa5fb71f5c450612aed3a7b741f170602e6ed8fab563",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.603523Z"
@@ -773,7 +769,7 @@
       "case_id": "cc14de7e4ae78fb3cab3817102edd7461fffb516fba40cfa7e95c168c073a797",
       "row_hash": "f44b992d4d45763368526a6d4b584e98de4a633a76fb40c9a23f86cbdaa2ada2",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.602416Z"
@@ -783,7 +779,7 @@
       "case_id": "b091b35a1046fe967ad0b6140c3c5e2833edd1ef2df9f461c202b308fcfde2eb",
       "row_hash": "1734eca6e458b0f84ca52f2a0775a48629eeb0eae5c9af0e66b3afa57ab4dd9c",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.601335Z"
@@ -793,7 +789,7 @@
       "case_id": "0ae12e03c5be484357634dbc61f55c9d3bc3472413eab8be07af9240c4662abf",
       "row_hash": "d2b8b7a5406b9d89221c0f687267fbcac8d3a7a1d1f5aa024747b0c5170def04",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.600061Z"
@@ -803,7 +799,7 @@
       "case_id": "8767f8dc35d2a3f2c24e8687a2b7109f9692511a0b20a4dd2f30d3dd0385546d",
       "row_hash": "36e9c1ffe683cf72152c26bf38699696fc3ca73841828ac19b2ff0ac0d4a7a85",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.598684Z"
@@ -813,7 +809,7 @@
       "case_id": "3526c8f59eb01d13ba9ce87727005bd5f76533d118c2a78462bf1c169c64ac83",
       "row_hash": "e212a0b7af958dd6ca2ba562220ab0e179599831de19b417dabbc0eaa2119df4",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.596994Z"
@@ -823,7 +819,7 @@
       "case_id": "1a76309409e7fec102ca502a084c809b687677f7022123f475a82ce543c11b87",
       "row_hash": "99b7460670c42e0e98a2dd5ff672eb0dad3ad08095db819a3f27a05d6246ef99",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.595389Z"
@@ -833,7 +829,7 @@
       "case_id": "36cb6d7441ad241c31b2881513a77539670bc3866f5465b7413945d443328a16",
       "row_hash": "9ef8e1160a5ddeeb8f2bf287766c51dbd95eaf0e212af96d05f1473764618cd4",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.59432Z"
@@ -843,7 +839,7 @@
       "case_id": "0ce61c13b9056a8f399a2205d111321fe5dada4c7e5331c6bdf2dd3667da024d",
       "row_hash": "09d3b1b9d20625085aa2e47a284fd5dd1975508ac79f400418b35e034671a26b",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.592956Z"
@@ -853,7 +849,7 @@
       "case_id": "d689f168f08e18182c9ba1d5fa37bb5c3fe1b50ec798e3c8984f5aa1a97f0ff3",
       "row_hash": "854e22bc3acbaf6fdec639af4c1926d6d2ace00896ca5e32ca2cfc6b08865706",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.591732Z"
@@ -863,7 +859,7 @@
       "case_id": "11a5f478c05dce2a9161f9047b89849cb946f98060eebabd394fd8694ea3b6db",
       "row_hash": "a5645b0ef84e10f859602e9ae863ed00a0ab29f20d33dd9de7004d11447cbd66",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.59Z"
@@ -873,7 +869,7 @@
       "case_id": "c4671939aefc3ecd8ed7f315e32e46ce11083b10aeec694a0119d23fe96953de",
       "row_hash": "7464af597a570ac62cf4170bdf2b3cca9f2da1e55483469f10368d3a7e4b6b8d",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:27.588216Z"
@@ -883,7 +879,7 @@
       "case_id": "7269818ec46a4b30e4aa512b1daeab05390c63ae7bd6d28e592a87e623ca3763",
       "row_hash": "740b7da2c29c56619900f6849bb3aaf1ade26d4fc35d0a879b95d842a80cbe2f",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.780704Z"
@@ -893,7 +889,7 @@
       "case_id": "9986bcf78e5c12efd7160c2f320afe66a6cc0245ba87a5920e0f45ca92b1f21b",
       "row_hash": "cd2f481ba20d9810c6be2dab6a5b8b003eed97241f350421677a84cca4638691",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.779385Z"
@@ -903,7 +899,7 @@
       "case_id": "f0eb4ffbfe070732858ab285d009903ae863ba2edfaee0770cdd8243490d06ff",
       "row_hash": "4666533f6be054a2fc5f887b6453d4ccf8dbc461bac90064ef4db61d2e9fc9d7",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.777951Z"
@@ -913,7 +909,7 @@
       "case_id": "b94e96b6a1a259364c310efad8561feffc0d73d2f2b7e06f90a69b18b0012660",
       "row_hash": "7e532fd71723cb1e2875cff35fd1706a1f785e1c5a2db6379e8696d25a5328d4",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.776861Z"
@@ -923,7 +919,7 @@
       "case_id": "589c30c68a5d5fe596e08932f0d7a748679c33bfa4a63f95a8fba14a98018bfe",
       "row_hash": "9b90add6b92a3c8e1f486dfc0a55f23acf142ffa93a81297d7aff9ef110bb8e3",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.77567Z"
@@ -933,7 +929,7 @@
       "case_id": "ce76ede6c19a512e883f730c0d134250bbf9717745dfc0c83642238c4a8b5263",
       "row_hash": "55a9aac908a28c076d358d1d86ba643289910833b829e257c08944fdd90c3cff",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.774157Z"
@@ -943,7 +939,7 @@
       "case_id": "016be56c84dd4314fedbd85e03d1a4aa91d3454d348a85a2501e1e2477a276e1",
       "row_hash": "c8fb9b9c045471d05c9d083c4489de58adf31dafa1bae4262014110177399542",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.772922Z"
@@ -953,7 +949,7 @@
       "case_id": "a675483e1b0a99a82363dc47102e26dcd9bf3b62e5963fa7e5eb05b358d9da5f",
       "row_hash": "a31e3e7ede419c7b9ff6a721db8e3627abd244ac8400916ec32ac06654764021",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.771048Z"
@@ -963,7 +959,7 @@
       "case_id": "e1b61519072d7c68bc046ca9575b96a328a1e936e58a8e9ebddbb245a7bc84dd",
       "row_hash": "84a931ff264083bda3f83550187f043654183322867a0f100a679d0322039174",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.76912Z"
@@ -973,7 +969,7 @@
       "case_id": "fc663135ababf7937892995ed36bc37c2c34c9205139e63c4050c1d0c932619f",
       "row_hash": "672c3acb07f357567c240bc0a11b1e84d9874c8e2292ffb267946b176d3381af",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.767103Z"
@@ -983,7 +979,7 @@
       "case_id": "fd56bc12139c44fcfc1364846247c38042796c8f1eb9b1a86188c84e8617bfc5",
       "row_hash": "7d252d30855e97698b2e76805091b794d62d39cdc9e53e52771388e9fb0c1cc9",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.765045Z"
@@ -993,7 +989,7 @@
       "case_id": "b0304c7662f48aea9a731b99deaba37aa0c0818c7361dffd01c468b858058a14",
       "row_hash": "a60c7336223fa508709aa0d2528052dcde455f47d5e8c7bd3417da6055a8291c",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:26.763054Z"
@@ -1003,7 +999,7 @@
       "case_id": "9ec271bd275d32309c3fa1887ea1f86eb581cc678a042c2af09a34c4bcc3c671",
       "row_hash": "02d4e3c0326d7007437a84c1f8c587ec555336382e06db88f17a4705e7457a18",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.903247Z"
@@ -1013,7 +1009,7 @@
       "case_id": "9f9ac3875fe77ef5e31fc6e39d6ca26b1e43c4811c452444b978281e95c8be3a",
       "row_hash": "4cbacdd2f66c8fa632eb57c8d58cf6102c29665082df63a862a469391a76bed5",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.901515Z"
@@ -1023,7 +1019,7 @@
       "case_id": "b64abd60b8813c135d69bb959bc38c3b3a088bbc39c4f11ca55acb09d974eb0e",
       "row_hash": "002046aa65bfb79d2a3b4c49283e3145c0327b1ed0126e1de239f6c59ce6e5b2",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.899681Z"
@@ -1033,7 +1029,7 @@
       "case_id": "77b4b151d6fe386a2b6ff0cc3a11a74d263db7c843db4d2b794a57b2b091a5f8",
       "row_hash": "d36f6b0bc95b25775f21e47c2b224b140fb7d29a93a0ad5134717c7a72d3c232",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.898035Z"
@@ -1043,7 +1039,7 @@
       "case_id": "b8b1de0eb58c6186cbffed69f0dfa5a0b23713b98bdc1ab0c1cebe4b55878528",
       "row_hash": "7ea542ffa88212b5c6f15efe3862cf7ea22e207b40b9cf07fab70f53765f7615",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.896334Z"
@@ -1053,7 +1049,7 @@
       "case_id": "629be8edf1f35850a81118455e4dd8e640dada1968d86b8a27f0ec081b7bcb9b",
       "row_hash": "763ab9dd6b352e13ed3931d544199ecb50c70d518598147d95d672980262512f",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.894736Z"
@@ -1063,7 +1059,7 @@
       "case_id": "adc289b0c9bea5e4d621135f42df14c8b23efcc2fc220466eab09191766776c2",
       "row_hash": "2bd0b0898a6896b61b4d3f1453d90c9362bc4bf28c5cf7abff6eaf73876d0fdb",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.893089Z"
@@ -1073,7 +1069,7 @@
       "case_id": "950d8fa2760331f7ececc3f243d029c49c9b2466fac2c98587f41fefee3019e4",
       "row_hash": "b5475023518d5e373fa8327afbae8d7bd959cb46ad0f8e3ff9e68308a6d99015",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.891304Z"
@@ -1083,7 +1079,7 @@
       "case_id": "f55ccd2a418faa1fe2b6f3cecedcc5b04a3a1aaa5ade7aebd735a6e623264c0b",
       "row_hash": "ced3dc6af2ed8c78df2b713717e625d62fa9e2ef819a1039754dc8187e9bebb0",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.889421Z"
@@ -1093,7 +1089,7 @@
       "case_id": "2d74e90ec271bf22bc623f622ae3d50c3a9edf7f66afa51ebe9b34fac729a94f",
       "row_hash": "79ed7a3f0bd9f6a0c47e00aa910901a44412bf1b80a0da5a03a61bfca636e541",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.887638Z"
@@ -1103,7 +1099,7 @@
       "case_id": "acc851b94e4022b3b70aecfdd324b7635fc1910a16c63baab944f389565ee245",
       "row_hash": "a238bdd5814a9e575c60a5f5210fe66ba854da5098652d54d9582bb055b5d2e5",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.885899Z"
@@ -1113,7 +1109,7 @@
       "case_id": "7dfde23679091d58dc57ddefa056ab1a1ed0f36a4fb989ae8b7a9815f6e533ed",
       "row_hash": "2e91fc860f3d99ed7a2a163151ed46df3d929d73f054a911b5102dbc117f8173",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.884183Z"
@@ -1123,7 +1119,7 @@
       "case_id": "1d53fafd55de290d3ed8f09df53f9434be5e2f3f86c0ef9fe34c57b54b851540",
       "row_hash": "4b9011397368397b33af880481e8cf2795cf04b03d1fda68fd964bc64965fef9",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.173466Z"
@@ -1133,7 +1129,7 @@
       "case_id": "5516804144f91d280c981a0b678549770648cf66391f8509525b434aaef0d451",
       "row_hash": "f97b08fa5423b69b835138d9d115734c03c24bf22d09b25c19dcd12ec5891c13",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.172324Z"
@@ -1143,7 +1139,7 @@
       "case_id": "18c97d02bf5672faca3542df9d572a1e58bf5d9740567ba6675d1004989fd839",
       "row_hash": "6128a192ea7315d84f1b68142c325f0fd17e3736bdaee0dae1e8d9890a9119dd",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.171021Z"
@@ -1153,7 +1149,7 @@
       "case_id": "c82ac563ea348199e93c0fd78a9d08c4c03a34c493c517f9d8f9b5ace3765c81",
       "row_hash": "8109fb4c3688458632d72a77960b1d01c0ca911f80660b2512d7cbdc01864bde",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.169754Z"
@@ -1163,7 +1159,7 @@
       "case_id": "e34d898fc1d97c5a40181891d637b6a718e281e7a7d6042162b409d53e13836e",
       "row_hash": "4dd5b710a2c1249b789297c12b91552d83652bf362f6a3e804a9f01b393b5119",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.168064Z"
@@ -1173,7 +1169,7 @@
       "case_id": "5d92421b4146bb1cdc13486a80df0327e55f826f868be8ea640d520dbd73494c",
       "row_hash": "67e6fe4ea086ac3937d1ff402fad2f4c8a5b2c42eab3c616de5d1eb1ea7347e8",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.166322Z"
@@ -1183,7 +1179,7 @@
       "case_id": "3d3badfe920c3fd1cdc63aaab166f31b6d8151db1e5daa67b63387695354bf03",
       "row_hash": "bc5a4f8cefc346d1f88e22e0505d9a933601f59abd869aa8bda8f845a9d7bd11",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.164787Z"
@@ -1193,7 +1189,7 @@
       "case_id": "fcd3df688a5160c478d8a27523d8153fedd621fe2e43b63eb23258b6e4d5571e",
       "row_hash": "23cffa2ed438a880eb8cf57e374de2f274aed5fb9afd0325b6d3af10c8f2017a",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.163038Z"
@@ -1203,7 +1199,7 @@
       "case_id": "c56b667953b3c32802d1ec1ac2ae0792933e516587da4ccbb09feb283a3a61d3",
       "row_hash": "5c80e12de650008743adbd0781cf813606ad1af9bcabe101a96acbcda87be514",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.161717Z"
@@ -1213,7 +1209,7 @@
       "case_id": "dcf59f0cbc2cddee6c979bf4ab18d1051326a79739a84882304f130ecb60122c",
       "row_hash": "73deee8b12a1e205c75c17cbae0d07ee6003d7e2d4a07831b1cafc4406b2e958",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.160109Z"
@@ -1223,7 +1219,7 @@
       "case_id": "82c4ebb35a3dce17d906778f65969a022e5090a6c47a9340a12280049602c4f4",
       "row_hash": "db188e6f9d6e4fe76bd7c324cfe53bd1624acf9ef46bd3723381bc5af69c788f",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.158597Z"
@@ -1233,7 +1229,7 @@
       "case_id": "1241f3cd161d88aff083933fbbd69eaeaeaba976ac064dc9962e622bf1e5bd33",
       "row_hash": "e3667827fc5f86f5a5f9634deed3d7622b1c79110db6797a51400d7e9bf0f524",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:25.157075Z"
@@ -1243,7 +1239,7 @@
       "case_id": "b0c2b01be507c369ebab865c14ed842858711f85f2c490c1357849d37e541c05",
       "row_hash": "d691a30ffeba701f4c45d9fe39fc6e7f1c9e6640a913253866bb057275ef5387",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.427401Z"
@@ -1253,7 +1249,7 @@
       "case_id": "9898e9a791231c93707d169f3a54069c50620c5a30229764e9b58887be0e8719",
       "row_hash": "020fd26b2647647317ee9ef9d5522c90b29c0a6b274b6a18e8e3c9e29ddc8466",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.426076Z"
@@ -1263,7 +1259,7 @@
       "case_id": "e57447fadeb2f345de6ed6975a566223d337819cff1ed4244dcf9794e986e60f",
       "row_hash": "21472eab72bf195e2ab2b531798fdec6130ac4be336c8c33b8cb904520b06afb",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.424913Z"
@@ -1273,7 +1269,7 @@
       "case_id": "262e6f902a2bc85b9111c0ffc803692c57cd645c10c67d6e151716851e5750f3",
       "row_hash": "be80c78afcedd490ef85237964bb22f406530c421c9ebaf83ab527960e3b9f79",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.423764Z"
@@ -1283,7 +1279,7 @@
       "case_id": "96432e15b7daf71be2722f9036566ea0b1a195ce24fbdf49ed523c97756cb57a",
       "row_hash": "5e6a174332607e91528c9a09219118db4d3f46b905b7269b7ecfaca96202d0bc",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.421845Z"
@@ -1293,7 +1289,7 @@
       "case_id": "cff8644f601e370859148b0e855a3eb77bfbd6192e53b635beb30907bb149be1",
       "row_hash": "8c2b0c208f9032340ae0d6a22cbfe5e305402b2afccac96dd21a49df5f40678c",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.420174Z"
@@ -1303,7 +1299,7 @@
       "case_id": "6392e5871a7b452cf7bb1fc7556e5f28255d6e56c2252f44cc90e58e09cc3fb9",
       "row_hash": "befbb4aaaf0194853a8c3aa0df6348603f6ca3cad12673c1a0bc1460f3a0711d",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.418222Z"
@@ -1313,7 +1309,7 @@
       "case_id": "aa8c42dd47d635566f544b38b3330d4dddeae20a25dd2e2c996acaa4ff23f358",
       "row_hash": "ae268c4b4d4eb44828d3f36fab8d9c89da26044656f1fffce83e1f7e9d45f36c",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.415953Z"
@@ -1323,7 +1319,7 @@
       "case_id": "6f758630ffb892ad50fb8015ab739eb9d0a713198875b4165628f51c932c79a3",
       "row_hash": "0de4bc5ddc568243ad50f5ab91c71c115b51530cfc78f07d9976c6056f32469b",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.414021Z"
@@ -1333,7 +1329,7 @@
       "case_id": "e2a5745a1e2781d125d2c15987d78d843bd62246d94d53ba7d301a0544c05059",
       "row_hash": "106cd033c77eb65f343cb283e678405ebabd16692958efd8b3d0870e2c0880a4",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.41205Z"
@@ -1343,7 +1339,7 @@
       "case_id": "cdeed534c737ba3f98f59eb95d885090992effe3b3fba24d6c3ab3d205df41e9",
       "row_hash": "9e26bd1854170eccfcec83c249fbdba244b0b20cc7037c3bc7ec9ec3ed95c867",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.410008Z"
@@ -1353,7 +1349,7 @@
       "case_id": "7e08e9e735d9d1682470d47735e451b21c0104ede1df140de25dfd4ee87224d2",
       "row_hash": "ddc9fde5e5d8e162cebfcc6c02fd8d51608cb553b4add9de408b828cdbef8ce5",
       "label_kind": null,
-      "status": "admitted",
+      "status": "eligible",
       "reason_code": null,
       "provenance_class": "attested",
       "created_at": "2026-12-20T04:11:24.408305Z"
